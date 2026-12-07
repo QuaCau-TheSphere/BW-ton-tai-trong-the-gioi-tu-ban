@@ -14,4 +14,4 @@ Thuyết trình, đi làm
 
 ## Nhỡ khẩn cấp thì sao
 ## Kiếm gì ăn
-[Cộng đồng có chủ đích](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/C%E1%BB%99ng%20%C4%91%E1%BB%93ng%20c%C3%B3%20ch%E1%BB%A7%20%C4%91%C3%ADch/index.md)
+[Cộng đồng cùng ý hướng](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/C%E1%BB%99ng%20%C4%91%E1%BB%93ng%20c%C3%B9ng%20%C3%BD%20h%C6%B0%E1%BB%9Bng/index.md)

@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-11-18T19:40
+updated: 2026-12-05T12:06
 aliases:
   - làng sinh thái ở Việt Nam
 created: 2025-12-25T16:42
@@ -20,14 +20,14 @@ Lưu ý rằng:
 Bạn có thể tham gia nhóm Facebook [CUỘC CÁCH MẠNG MỘT-CỌNG-RƠM](https://www.facebook.com/groups/381947618639212)
 
 ### Kulavietnam
-Đây là nhóm nghiên cứu nhân học. Họ quan tâm đến việc thấy được các biểu tượng văn hóa, các mạng lưới xã hội cũng như cách các thiết chế quyền lực đang vận hành. Ngoài ra họ cũng xây dựng các mô hình tài chính giúp người nông dân có thể tự chủ được tốt hơn (VD: [VSLA](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/T%C3%A0i%20ch%C3%ADnh%20vi%20m%C3%B4,%20t%C3%A0i%20ch%C3%ADnh%20thay%20th%E1%BA%BF/Qu%E1%BB%B9%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng/VSLA/index.md), [AMAP](../../%F0%9F%93%90D%E1%BB%B1%20%C3%A1n/X%C3%A2y%20d%E1%BB%B1ng%20h%E1%BB%87%20th%E1%BB%91ng%20kinh%20t%E1%BA%BF%20m%E1%BB%9Bi/N%C3%B4ng%20nghi%E1%BB%87p/AMAP.md)).
+Đây là nhóm nghiên cứu nhân học. Họ quan tâm đến việc thấy được các biểu tượng văn hóa, các mạng lưới xã hội cũng như cách các thiết chế quyền lực đang vận hành. Ngoài ra họ cũng xây dựng các mô hình tài chính giúp người nông dân có thể tự chủ được tốt hơn (VD: [VSLA](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/T%C3%A0i%20ch%C3%ADnh%20vi%20m%C3%B4,%20t%C3%A0i%20ch%C3%ADnh%20thay%20th%E1%BA%BF/Qu%E1%BB%B9%20c%E1%BB%99ng%20%C4%91%E1%BB%93ng/VSLA/index.md), [AMAP](../../%F0%9F%93%90D%E1%BB%B1%20%C3%A1n/X%C3%A2y%20d%E1%BB%B1ng%20h%E1%BB%87%20th%E1%BB%91ng%20kinh%20t%E1%BA%BF%20m%E1%BB%9Bi/AMAP.md)).
 
 Một số bài viết của họ liên quan đến nông nghiệp:
 - [Phải chăng đã đến lúc chống lại khái niệm nông nghiệp hữu cơ?](https://www.facebook.com/share/p/1HArAcqthY/)
 - [Chứng chỉ hữu cơ đang giết ước mơ nông hộ](https://www.facebook.com/share/p/1BUgAMmkzS/)
-
+### [Gìn Giữ Giống Xưa](https://www.facebook.com/gingiugiongxua/?__mmr=1&_rdr)
 ### VCIL
-Sứ mệnh của VCIL hướng tới việc [Địa phương hóa](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/%C4%90%E1%BB%8Ba%20ph%C6%B0%C6%A1ng%20h%C3%B3a/index.md), xóa bỏ [Tư duy khan hiếm](./T%C6%B0%20duy%20khan%20hi%E1%BA%BFm.md), xây dựng các mô hình kinh tế và tài chính thay thế,  hơn là tập trung vào nông nghiệp sinh thái. Nhưng vì các [Cộng đồng có chủ đích](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/C%E1%BB%99ng%20%C4%91%E1%BB%93ng%20c%C3%B3%20ch%E1%BB%A7%20%C4%91%C3%ADch/index.md) là một mô hình để đạt được mục tiêu đó, và vì nhiều cộng đồng có chủ đích là các làng sinh thái, nên họ cũng có nhiều kết nối tới các làng sinh thái trong và ngoài nước. Họ có các chương trình du lịch học tập cộng đồng ở Ấn Độ, Hàn Quốc, Thái Lan. Ở Việt Nam thì có tới các cộng đồng Hòa Bắc (Đà Nẵng), Cẩm Kim (Hội An), Sa Huỳnh (Quảng Ngãi).
+Sứ mệnh của VCIL hướng tới việc [Địa phương hóa](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/%C4%90%E1%BB%8Ba%20ph%C6%B0%C6%A1ng%20h%C3%B3a/index.md), xóa bỏ [Tư duy khan hiếm](./T%C6%B0%20duy%20khan%20hi%E1%BA%BFm.md), xây dựng các mô hình kinh tế và tài chính thay thế,  hơn là tập trung vào nông nghiệp sinh thái. Nhưng vì các [Cộng đồng cùng ý hướng](../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/C%E1%BB%99ng%20%C4%91%E1%BB%93ng%20c%C3%B9ng%20%C3%BD%20h%C6%B0%E1%BB%9Bng/index.md) là một mô hình để đạt được mục tiêu đó, và vì nhiều cộng đồng có chủ đích là các làng sinh thái, nên họ cũng có nhiều kết nối tới các làng sinh thái trong và ngoài nước. Họ có các chương trình du lịch học tập cộng đồng ở Ấn Độ, Hàn Quốc, Thái Lan. Ở Việt Nam thì có tới các cộng đồng Hòa Bắc (Đà Nẵng), Cẩm Kim (Hội An), Sa Huỳnh (Quảng Ngãi).
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/8CqjWrQ_EG0?si=CGf1RSHBYihSz4Mm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

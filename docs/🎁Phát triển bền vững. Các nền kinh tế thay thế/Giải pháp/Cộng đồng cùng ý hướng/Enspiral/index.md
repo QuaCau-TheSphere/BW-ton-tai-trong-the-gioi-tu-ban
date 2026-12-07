@@ -5,7 +5,7 @@ created: 2025-11-13T10:23
 title: Enspiral
 ---
 Khái niệm:: 
-[Cộng đồng có chủ đích](../index.md) [Enspiral](https://www.enspiral.com/) tạo ra 
+[Cộng đồng cùng ý hướng](../index.md) [Enspiral](https://www.enspiral.com/) tạo ra 
 [Loomio - make decisions together](https://www.loomio.com/)
 
 [Sổ tay](https://handbook.enspiral.com)

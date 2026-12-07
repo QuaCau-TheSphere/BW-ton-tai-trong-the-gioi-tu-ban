@@ -48,7 +48,7 @@ Lý do cho một người vay là một lý do đạo đức, và
 Trách nhiệm gia đình
 Tự mâu thuẫn với chính mình
 Muốn tận dụng nguồn lực của Nhật, nhưng lại không thấy Nhật tin cậy
-đâu phải là không có [Cộng đồng có chủ đích](../../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/C%E1%BB%99ng%20%C4%91%E1%BB%93ng%20c%C3%B3%20ch%E1%BB%A7%20%C4%91%C3%ADch/index.md). Nó đã có rồi?
+đâu phải là không có [Cộng đồng cùng ý hướng](../../../%F0%9F%8E%81Ph%C3%A1t%20tri%E1%BB%83n%20b%E1%BB%81n%20v%E1%BB%AFng.%20C%C3%A1c%20n%E1%BB%81n%20kinh%20t%E1%BA%BF%20thay%20th%E1%BA%BF/Gi%E1%BA%A3i%20ph%C3%A1p/C%E1%BB%99ng%20%C4%91%E1%BB%93ng%20c%C3%B9ng%20%C3%BD%20h%C6%B0%E1%BB%9Bng/index.md). Nó đã có rồi?
 
 Nó sẽ trả tiền điện, nước cho gia đình thế nào? Ngăn mấy đứa đòi nợ đến nhà làm phiền ra sao? Chữa trị bệnh ung thư cho cha mẹ thế nào? Đem đến cho con mình một nền giáo dục tử tế như thế nào? Hay rốt cuộc nó vẫn là dành cho những nhóm may mắn hơn?
 [Tư duy khan hiếm](../../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/S%E1%BB%91ng%20v%E1%BB%ABa%20%C4%91%E1%BB%A7,%20b%E1%BB%81n%20v%E1%BB%AFng,%20ti%E1%BA%BFt%20ki%E1%BB%87m/T%C6%B0%20duy%20khan%20hi%E1%BA%BFm.md)
