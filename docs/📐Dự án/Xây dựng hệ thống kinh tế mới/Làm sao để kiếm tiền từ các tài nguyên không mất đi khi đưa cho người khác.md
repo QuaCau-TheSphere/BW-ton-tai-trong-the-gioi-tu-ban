@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-10-24T20:14
-updated: 2026-10-28T13:08
+updated: 2026-11-30T13:00
 title: Làm sao để kiếm tiền từ các tài nguyên không mất đi khi đưa cho người khác?
 description: Làm sao để kiếm tiền từ việc xây dựng cộng đồng?
 aliases:
@@ -16,6 +16,8 @@ Nguyên lý chung là [Những tài nguyên vô hạn sẽ làm những tài ngu
 - **Kiến thức:** bán sách, bán khóa học, thu phí tham gia buổi chia sẻ, bài giảng
 - **Sách điện tử, video, phần mềm, dữ liệu:** bán quyền truy cập, phiên bản đầy đủ, quảng cáo
 - **Cơ sở vật chất:** vé tham quan 
+
+[Các ý tưởng kinh doanh, đầu tư](../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/%C3%9D%20t%C6%B0%E1%BB%9Fng%20ki%E1%BA%BFm%20ti%E1%BB%81n/%C3%9D%20t%C6%B0%E1%BB%9Fng/T%E1%BB%B1%20kinh%20doanh,%20%C4%91%E1%BA%A7u%20t%C6%B0/index.md)
 
 ## Tìm ngân sách hỗ trợ
 - Tài trợ của chính phủ, tổ chức quốc tế
