@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-09-06T12:07
+updated: 2026-11-30T12:59
 aliases:
   - săn giá rẻ, khuyến mãi, giảm giá, voucher
   - Làm sao để tìm được thông tin giảm giá tốt nhất?
@@ -18,6 +18,8 @@ Giảm giá phim từ ngân hàng, ví điện tử
 Điều gì khiến nhân viên ngân hàng không đăng lên các nhóm xem phim? Có được thông tin tức thời về các nhu cầu khác nhau. Phim thì chỉ là nhóm phim, muốn đồ ăn thì phải qua nhóm đồ ăn. Tức là vẫn phải chịu khó săn. Còn cái này là như một cổng thông tin, hỏi và được trả lời. Một số chương trình chỉ dành ưu đãi cho một số khách hàng nhất định
 
 Các công ty tội gì không muốn. Đã có Urbox, Golder Spoon rồi. Điểm hơn là đa dạng ngành dịch vụ.
+
+ Cũng có thể xem là giống với vựa ve chai: lấy thứ người ta cũng sẽ bỏ để dùng
  
 ## Điều gì khiến họ có động lực để chia sẻ vào?
 - Kiếm tiền cho bản thân (đạt KPI)?
