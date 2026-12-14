@@ -77,12 +77,15 @@ Lộc chọn Vietinbank vì [nó là một trong bốn ngân hàng lớn ở Vi�
 | Momo ví trả sau                                                                              | Lộc       | 3tr     | Lộc muốn đóng lại để lúc mở lại lên được hạng mức cao hơn       |
 | Vietinbank                                                                                   | Lộc       |         |                                                                 |
 
+
 ## Xem thêm
 - [Hồ sơ vay của Lý Minh Nhật](./H%E1%BB%93%20s%C6%A1%20vay.md)
 - [Kế hoạch tài chính cá nhân của Nhật](./K%E1%BA%BF%20ho%E1%BA%A1ch%20t%C3%A0i%20ch%C3%ADnh%20c%C3%A1%20nh%C3%A2n.md)
 - [Các dịch vụ vay tín chấp](../../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/Ch%E1%BB%8Dn%20s%E1%BA%A3n%20ph%E1%BA%A9m%20ph%C3%B9%20h%E1%BB%A3p/Vay%20t%C3%ADn%20ch%E1%BA%A5p/index.md)
-- [Ý tưởng kiếm tiền từ Nhật](../../Gi%C3%BAp%20nhau%20ki%E1%BA%BFm%20ti%E1%BB%81n/%C3%9D%20t%C6%B0%E1%BB%9Fng%20ki%E1%BA%BFm%20ti%E1%BB%81n%20t%E1%BB%AB%20Nh%E1%BA%ADt.md)
+- [Ý tưởng kiếm tiền từ Nhật](./%C3%9D%20t%C6%B0%E1%BB%9Fng%20ki%E1%BA%BFm%20ti%E1%BB%81n%20t%E1%BB%AB%20Nh%E1%BA%ADt.md)
 - [Hướng dẫn sử dụng nguồn lực của Lý Minh Nhật](https://nhucầu.quảcầu.cc/2%20Thực%20thể/Cá%20nhân/Nhật/Cách%20làm%20việc/Hướng%20dẫn%20sử%20dụng%20nguồn%20lực?utm_source=Vault+B+Tư+bản+và+các+hình+thái+kinh+tế+thay+thế+(Dự+án)&utm_medium=Vault&utm_campaign=A1&utm_content=📐Dự+án%2FΞ+Người+chơi%2FLý+Minh+Nhật%2FCác+khoản+tài+sản+và+khoản+nợ+Nhật+đứng+tên+(phiên+bản+cho+bạn+bè).md&utm_term=)
 
 ## Nơi thảo luận
 ![](https://imagizer.imageshack.com/a/img923/1273/jQAnX6.png)
+
+![To_khai_02_QTT_TNCN.pdf](../../../assets/attachments/To_khai_02_QTT_TNCN.pdf)
