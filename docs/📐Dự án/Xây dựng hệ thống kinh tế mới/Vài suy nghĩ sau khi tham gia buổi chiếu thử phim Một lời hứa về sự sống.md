@@ -1,7 +1,6 @@
 ---
 share: true
 created: 2026-12-14T14:43
-updated: 2026-12-14T17:29
 ---
 # Vài suy nghĩ sau khi tham gia buổi chiếu thử bộ phim Một lời hứa về sự sống
 Đây là vài suy nghĩ của mình sau khi tham gia buổi chiếu thử bộ phim *Một lời hứa về sự sống* ngày 13/12/2026.
@@ -25,6 +24,8 @@ Mình nghĩ người xem có thể đồng ý về những tác hại của tư 
 - Dường như các xu hướng nông nghiệp kia cũng giúp nông dân sống được với nghề, bảo vệ môi trường, góp phần chống biến đổi khí hậu?
 
 Nói cách khác, thay vì bắt đầu bằng việc cung cấp kiến thức thì nên bắt đầu bằng các nhầm lẫn. [Video này có nói sâu hơn về chuyện đó](https://www.youtube.com/watch?v=RQaW2bFieo8).
+
+Ngoài ra cũng có thể nói thêm về một thế giới mà ở đó nông nghiệp sinh thái được phổ biến sẽ trông như thế nào. Việc thấy được một tầm nhìn lớn cũng tạo cảm hứng để thay đổi. 
 
 ## Giải pháp cho người ở đô thị
 Sau khi đã hiểu được vấn đề tốt hơn thì họ sẽ muốn biết giải pháp họ có thể làm là gì. Bộ phim có đưa ra một số gợi ý như ăn trong chánh niệm hay chọn món mỗi bữa ăn, nhưng cũng chỉ nhắc thoáng qua, và cũng chưa trả lời được câu hỏi là nếu họ muốn mua sản phẩm nông nghiệp sinh thái khi ở ngay trong thành phố thì như thế nào. Tức là nên nói thêm về các phương thức phân phối sản phẩm ở đô thị, như các bữa ăn cộng đồng, câu lạc bộ tiêu dùng, quỹ AMAP, v.v.
