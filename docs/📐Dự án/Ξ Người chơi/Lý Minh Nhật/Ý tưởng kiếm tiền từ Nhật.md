@@ -16,9 +16,10 @@ aliases:
 - Đóng góp vào [Các ý tưởng kinh doanh, đầu tư](../../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/%C3%9D%20t%C6%B0%E1%BB%9Fng%20ki%E1%BA%BFm%20ti%E1%BB%81n/%C3%9D%20t%C6%B0%E1%BB%9Fng/T%E1%BB%B1%20kinh%20doanh,%20%C4%91%E1%BA%A7u%20t%C6%B0/index.md). 
 - [Mở rộng mối quan hệ](../../M%E1%BB%9F%20r%E1%BB%99ng%20m%E1%BB%91i%20quan%20h%E1%BB%87/index.md) (tăng [Tài sản vô hình](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Kinh%20t%E1%BA%BF%20h%E1%BB%8Dc/T%C3%A0i%20s%E1%BA%A3n%20v%C3%B4%20h%C3%ACnh.md))
 - Nếu bạn tìm được quỹ nghiên cứu nào sẵn sàng tài trợ cho những nghiên cứu của Nhật thì bạn cũng sẽ được nhận. VD: [Quỹ Phát triển khoa học, công nghệ và đổi mới sáng tạo Thành phố Hồ Chí Minh](https://hcmfosti.vn/)
-
+80000 giờ
 - Hiệp hội doanh nghiệp nhỏ và vừa 
 - Viện 
+- Dạy học: chung dung
 ## Xem thêm
 - [Nhóm giúp nhau kiếm tiền](../../Gi%C3%BAp%20nhau%20ki%E1%BA%BFm%20ti%E1%BB%81n/index.md)
 - [Ý tưởng tiết kiệm](../../../%F0%9F%93%9CT%C3%A0i%20nguy%C3%AAn/S%E1%BB%91ng%20v%E1%BB%ABa%20%C4%91%E1%BB%A7,%20b%E1%BB%81n%20v%E1%BB%AFng,%20ti%E1%BA%BFt%20ki%E1%BB%87m/index.md)
