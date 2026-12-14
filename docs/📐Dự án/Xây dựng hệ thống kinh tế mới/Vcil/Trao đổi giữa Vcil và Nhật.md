@@ -362,3 +362,5 @@ Cảm ơn các bạn đã mời tham gia lại, nhưng vẫn còn sự chưa đ�
 Xung quanh vẫn có những người bạn chung, vẫn có thể Mình vẫn có thể đóng góp cho nhau bằng những
 
 Trước khi FSF (hoặc những người) đề xuất khái niệm đó thì khái niệm đó không tồn tại. 
+
+Mình hiểu là các bạn muốn nói chuyện trên phương diện pháp lý
