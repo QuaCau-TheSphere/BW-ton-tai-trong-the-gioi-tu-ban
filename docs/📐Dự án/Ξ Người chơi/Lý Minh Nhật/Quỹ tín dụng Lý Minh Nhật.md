@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-08-21T09:20
-updated: 2026-11-21T14:19
+updated: 2026-12-14T20:51
 aliases:
   - nhờ Nhật đứng tên
   - Các khoản tài sản và khoản nợ Nhật đứng tên (phiên bản cho bạn bè)
@@ -88,4 +88,4 @@ Lộc chọn Vietinbank vì [nó là một trong bốn ngân hàng lớn ở Vi�
 ## Nơi thảo luận
 ![](https://imagizer.imageshack.com/a/img923/1273/jQAnX6.png)
 
-![To_khai_02_QTT_TNCN.pdf](../../../assets/attachments/To_khai_02_QTT_TNCN.pdf)
+
