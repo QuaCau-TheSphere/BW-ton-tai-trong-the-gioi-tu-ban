@@ -1,7 +1,8 @@
 ---
 share: true
 created: 2026-12-22T14:47
-updated: 2026-12-22T20:33
+updated: 2026-12-25T20:05
+title: Người lao động trong nền kinh tế gig vẫn phụ thuộc vào các nền tảng về mặt thu nhập, bị kiểm soát thông qua các thuật toán phân công công việc, đánh giá hiệu suất và cơ chế loại họ khỏi hệ thống giống như lao động truyền thống
 ---
 Khái niệm:: [Người lao động](../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Ng%C6%B0%E1%BB%9Di%20lao%20%C4%91%E1%BB%99ng.md)
 

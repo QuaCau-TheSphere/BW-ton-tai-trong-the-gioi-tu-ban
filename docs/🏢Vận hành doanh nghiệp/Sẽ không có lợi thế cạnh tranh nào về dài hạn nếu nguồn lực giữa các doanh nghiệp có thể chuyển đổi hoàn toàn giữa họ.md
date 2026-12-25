@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2026-12-24T14:48
-updated: 2026-12-24T14:57
+updated: 2026-12-25T19:58
 ---
 Khái niệm:: [Doanh nghiệp](../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Doanh%20nghi%E1%BB%87p.md), [Tài nguyên, nguồn lực](../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/T%C3%A0i%20nguy%C3%AAn,%20ngu%E1%BB%93n%20l%E1%BB%B1c.md), [Cạnh tranh](../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/Kinh%20t%E1%BA%BF%20h%E1%BB%8Dc/C%E1%BA%A1nh%20tranh.md)
 
