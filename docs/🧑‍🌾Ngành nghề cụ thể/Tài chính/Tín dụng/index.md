@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-04-14T17:18
-updated: 2026-07-27T02:27
+updated: 2026-12-19T21:22
 title: Tín dụng
 ---
 Khái niệm:: 
@@ -24,3 +24,4 @@ Nguồn:: [Ảnh hưởng của các tổ chức tài chính vi mô đối với
 [Tình hình xử lý nợ xấu ngân hàng](https://tienphong.vn/tinh-hinh-xu-ly-no-xau-ngan-hang-post1716381.tpo?gidzl=vl8GFa-d9tFbv1W_Jh0YTkNi73rJjtSbgkaSE0gpTd2gxaXk0h8a8gde7pi2i25nehjERpUORGvxJAmlSW)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/6kiAsFA4c6Q?si=5qFP1IFmJzZZldOv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+

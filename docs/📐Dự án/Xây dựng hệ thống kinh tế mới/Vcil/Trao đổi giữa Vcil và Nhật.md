@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-11-24T21:28
+updated: 2026-12-23T16:24
 created: 2026-04-24T23:19
 ---
 ## Vcil gửi 23/4/2026
@@ -364,3 +364,7 @@ Xung quanh vẫn có những người bạn chung, vẫn có thể Mình vẫn c
 Trước khi FSF (hoặc những người) đề xuất khái niệm đó thì khái niệm đó không tồn tại. 
 
 Mình hiểu là các bạn muốn nói chuyện trên phương diện pháp lý
+
+Tính minh bạch không phải do các bạn quyết định, mà phải có cơ chế giám sát độc lập. Không có cách gì để đảm bảo các bạn đang lạm dụng
+
+QUyền được giải thích
