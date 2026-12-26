@@ -12,4 +12,4 @@ Website:: [bvbank.net.vn](bvbank.net.vn)
 Ngày thành lập:: 25/12/1992
 Vốn điều lệ (tỷ đồng):: 5,519.00
 
-[Hay chặn pos quanh ngày đáo](Hay%20ch%E1%BA%B7n%20pos%20quanh%20ng%C3%A0y%20%C4%91%C3%A1o.md)
+[Hay chặn pos quanh ngày đáo](./Hay%20ch%E1%BA%B7n%20pos%20quanh%20ng%C3%A0y%20%C4%91%C3%A1o.md)

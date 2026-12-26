@@ -1,9 +1,9 @@
 ---
 share: true
-updated: 2026-09-23T13:11
+updated: 2026-12-26T14:51
 created: 2025-09-01T20:07
 ---
-Khái niệm:: 
+Khái niệm:: [CCCD](../../../../../%CE%9E%20Meta/Kh%C3%A1i%20ni%E1%BB%87m/CCCD.md)
 Họ có thể vào được tài khoản ngân hàng của mình, chỉ cần mặt trước căn cước công dân của cộng với số điện thoại của mình. 
 mà không cần số tài khoản của mình, mà 
 Cái tài khoản mà anh bắt buộc phải kyc
