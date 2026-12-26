@@ -1,11 +1,15 @@
 ---
 share: true
 created: 2026-12-25T17:22
-updated: 2026-12-25T17:22
+updated: 2026-12-26T14:52
+aliases:
+  - Căn cước công dân
 ---
-<% tp.file.cursor() %>
-
 - 💸Hình thức kiếm tiền: 
-    - [Dịch vụ đáo rút lấy hoá đơn và đòi xem CCCD của mình để chứng minh rằng đây là giao dịch với chính chủ](../../%F0%9F%92%B8H%C3%ACnh%20th%E1%BB%A9c%20ki%E1%BA%BFm%20ti%E1%BB%81n/Thi%E1%BA%BFu%20li%C3%AAm%20ch%C3%ADnh.%20Ph%E1%BA%A1m%20ph%C3%A1p/M%E1%BA%B7t%20kh%C3%A1ch%20quan/C%C3%A1ch%20th%E1%BB%B1c%20hi%E1%BB%87n/D%E1%BB%8Bch%20v%E1%BB%A5%20t%C3%A0i%20ch%C3%ADnh/%C4%90%C3%A1o%20r%C3%BAt%20t%C3%A0i%20kho%E1%BA%A3n%20t%C3%ADn%20d%E1%BB%A5ng/D%E1%BB%8Bch%20v%E1%BB%A5%20%C4%91%C3%A1o%20r%C3%BAt%20l%E1%BA%A5y%20ho%C3%A1%20%C4%91%C6%A1n%20v%C3%A0%20%C4%91%C3%B2i%20xem%20CCCD%20c%E1%BB%A7a%20m%C3%ACnh%20%C4%91%E1%BB%83%20ch%E1%BB%A9ng%20minh%20r%E1%BA%B1ng%20%C4%91%C3%A2y%20l%C3%A0%20giao%20d%E1%BB%8Bch%20v%E1%BB%9Bi%20ch%C3%ADnh%20ch%E1%BB%A7.md)
+    - [Dịch vụ đáo rút lấy hoá đơn và đòi xem CCCD của mình để giảm nguy cơ bị công an, ngân hàng để ý đến mình](../../%F0%9F%92%B8H%C3%ACnh%20th%E1%BB%A9c%20ki%E1%BA%BFm%20ti%E1%BB%81n/Thi%E1%BA%BFu%20li%C3%AAm%20ch%C3%ADnh.%20Ph%E1%BA%A1m%20ph%C3%A1p/M%E1%BA%B7t%20kh%C3%A1ch%20quan/C%C3%A1ch%20th%E1%BB%B1c%20hi%E1%BB%87n/D%E1%BB%8Bch%20v%E1%BB%A5%20t%C3%A0i%20ch%C3%ADnh/%C4%90%C3%A1o%20r%C3%BAt%20t%C3%A0i%20kho%E1%BA%A3n%20t%C3%ADn%20d%E1%BB%A5ng/D%E1%BB%8Bch%20v%E1%BB%A5%20%C4%91%C3%A1o%20r%C3%BAt%20l%E1%BA%A5y%20ho%C3%A1%20%C4%91%C6%A1n%20v%C3%A0%20%C4%91%C3%B2i%20xem%20CCCD%20c%E1%BB%A7a%20m%C3%ACnh%20%C4%91%E1%BB%83%20gi%E1%BA%A3m%20nguy%20c%C6%A1%20b%E1%BB%8B%20c%C3%B4ng%20an,%20ng%C3%A2n%20h%C3%A0ng%20%C4%91%E1%BB%83%20%C3%BD%20%C4%91%E1%BA%BFn%20m%C3%ACnh.md)
+    - [Bị lấy CCCD để vay nợ hoặc mở công ty mà không biết](../../%F0%9F%92%B8H%C3%ACnh%20th%E1%BB%A9c%20ki%E1%BA%BFm%20ti%E1%BB%81n/Thi%E1%BA%BFu%20li%C3%AAm%20ch%C3%ADnh.%20Ph%E1%BA%A1m%20ph%C3%A1p/M%E1%BA%B7t%20kh%C3%A1ch%20quan/C%C3%A1ch%20th%E1%BB%B1c%20hi%E1%BB%87n/L%E1%BB%ABa%20%C4%91%E1%BA%A3o/%C4%90%C3%A1nh%20v%C3%A0o%20giao%20%C6%B0%E1%BB%9Bc%20x%C3%A3%20h%E1%BB%99i/B%E1%BB%8B%20l%E1%BA%A5y%20CCCD%20%C4%91%E1%BB%83%20vay%20n%E1%BB%A3%20ho%E1%BA%B7c%20m%E1%BB%9F%20c%C3%B4ng%20ty%20m%C3%A0%20kh%C3%B4ng%20bi%E1%BA%BFt.md)
+    - [Chỉ cần ảnh mặt trước CCCD và SĐT của một người là có thể truy cập được vào tài khoản ngân hàng của họ](../../%F0%9F%92%B8H%C3%ACnh%20th%E1%BB%A9c%20ki%E1%BA%BFm%20ti%E1%BB%81n/Thi%E1%BA%BFu%20li%C3%AAm%20ch%C3%ADnh.%20Ph%E1%BA%A1m%20ph%C3%A1p/M%E1%BA%B7t%20kh%C3%A1ch%20quan/C%C3%B4ng%20c%E1%BB%A5%20th%E1%BB%B1c%20hi%E1%BB%87n,%20k%C3%AAnh%20t%E1%BA%A5n%20c%C3%B4ng,%20%C4%91i%E1%BB%81u%20ki%E1%BB%87n%20h%E1%BB%97%20tr%E1%BB%A3/%C4%90i%E1%BB%81u%20c%E1%BA%A7n%20%C4%91%E1%BB%83%20%C3%BD/Ch%E1%BB%89%20c%E1%BA%A7n%20%E1%BA%A3nh%20m%E1%BA%B7t%20tr%C6%B0%E1%BB%9Bc%20CCCD%20v%C3%A0%20S%C4%90T%20c%E1%BB%A7a%20m%E1%BB%99t%20ng%C6%B0%E1%BB%9Di%20l%C3%A0%20c%C3%B3%20th%E1%BB%83%20truy%20c%E1%BA%ADp%20%C4%91%C6%B0%E1%BB%A3c%20v%C3%A0o%20t%C3%A0i%20kho%E1%BA%A3n%20ng%C3%A2n%20h%C3%A0ng%20c%E1%BB%A7a%20h%E1%BB%8D.md)
 
+- 🧑‍🌾Ngành nghề cụ thể: 
+    - [Muốn vay tín chấp thì ngân hàng đòi hỏi phải sử dụng tài khoản nhiều. Công ty tài chính tiêu dùng thì chỉ cần CCCD](../../%F0%9F%A7%91%E2%80%8D%F0%9F%8C%BENg%C3%A0nh%20ngh%E1%BB%81%20c%E1%BB%A5%20th%E1%BB%83/T%C3%A0i%20ch%C3%ADnh/T%C3%ADn%20d%E1%BB%A5ng/T%C3%ADn%20d%E1%BB%A5ng%20t%C6%B0%20b%E1%BA%A3n/Vay%20n%E1%BB%A3/D%E1%BB%B1a%20tr%C3%AAn%20%C4%91i%E1%BB%83m%20t%C3%ADn%20d%E1%BB%A5ng/Kho%E1%BA%A3n%20vay%20c%E1%BB%A7a%20t%E1%BB%95%20ch%E1%BB%A9c%20t%C3%A0i%20ch%C3%ADnh%20ti%C3%AAu%20d%C3%B9ng/Mu%E1%BB%91n%20vay%20t%C3%ADn%20ch%E1%BA%A5p%20th%C3%AC%20ng%C3%A2n%20h%C3%A0ng%20%C4%91%C3%B2i%20h%E1%BB%8Fi%20ph%E1%BA%A3i%20s%E1%BB%AD%20d%E1%BB%A5ng%20t%C3%A0i%20kho%E1%BA%A3n%20nhi%E1%BB%81u.%20C%C3%B4ng%20ty%20t%C3%A0i%20ch%C3%ADnh%20ti%C3%AAu%20d%C3%B9ng%20th%C3%AC%20ch%E1%BB%89%20c%E1%BA%A7n%20CCCD.md)
 
