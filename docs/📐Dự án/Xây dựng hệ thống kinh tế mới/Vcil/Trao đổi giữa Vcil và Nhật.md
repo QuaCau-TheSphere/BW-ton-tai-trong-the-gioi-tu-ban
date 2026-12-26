@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-12-23T16:24
+updated: 2026-12-25T23:52
 created: 2026-04-24T23:19
 ---
 ## Vcil gửi 23/4/2026
@@ -368,3 +368,5 @@ Mình hiểu là các bạn muốn nói chuyện trên phương diện pháp lý
 Tính minh bạch không phải do các bạn quyết định, mà phải có cơ chế giám sát độc lập. Không có cách gì để đảm bảo các bạn đang lạm dụng
 
 QUyền được giải thích
+
+Việc cứ bám vào bảo vệ dữ liệu người dùng chứng tỏ các bạn đang không hiểu vấn đề là gì
